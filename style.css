@@ -1,0 +1,49 @@
+body {
+  font: 12pt Arial;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+
+input[type="button"] {
+  font-size: 12pt;
+  padding: 10px 20px;
+}
+
+.centro {
+  text-align: center;
+}
+
+/* Container flexível com 3 colunas */
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Cada coluna */
+.coluna {
+  flex: 1;
+  text-align: center;
+}
+
+h3{
+  font-style:oblique ;
+}
+header{
+  width:auto;
+  background-color: black;
+  height: 60px;
+}
+#cab{background-color: rgb(4, 189, 4);
+float: right;
+margin-top: 10px;
+margin-right: 9px;}
+

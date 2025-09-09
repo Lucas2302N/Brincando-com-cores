@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brincando com cores</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<header> 
+        <input id="cab" type="button" value="Veja seu apelido aqui." onmouseOver="alert('Olá, ' +Nome+ ' olha você aqui.')"> <br><br>
+</header>
+
+<body>
+
+    <h1 class="centro">Teste diferentes fundos a seguir...</h1>
+
+    <!-- Container com 3 colunas -->
+    <div class="container">
+        <!-- Coluna 1 -->
+        <div class="coluna">
+            <input type="radio" value="Branco" onmouseOver="alert('Estes botões iram mudar a cor do fundo.')"> <h8>Mais informações</h8> <br><br>
+            <h3>Clique em um dos botões para alterar <br> a cor de fundo da página</h3>
+            <input type="button" value="Branco" onclick="document.bgColor='white'"><br><br>
+            <input type="button" value="Azul" onclick="document.bgColor='blue'"><br><br>
+            <input type="button" value="Preto" onclick="document.bgColor='black'"><br><br>
+            <input type="button" value="Amarelo Ouro" onclick="document.bgColor='gold'"><br><br>
+
+        </div>
+
+        <!-- Coluna 2 -->
+            <div class="coluna">
+            <input type="radio" value="Branco" onmouseOver="alert('Estes botões iram mudar a cor do fundo.')"> <h8>Mais informações</h8> <br><br>
+            <h3>Mais opções de fundo</h3>
+            <input type="button" value="Verde" onclick="document.bgColor='green'"><br><br>
+            <input type="button" value="Rosa" onclick="document.bgColor='pink'"><br><br>
+            <input type="button" value="Azul Claro" onclick="document.bgColor='aqua'"><br><br>
+            <input type="button" value="Vermelho" onclick="document.bgColor='red'"><br><br>
+
+        </div>
+
+        <!-- Coluna 3 -->
+        <div class="coluna">
+             <input type="radio" value="Branco" onmouseOver="alert('Estes botões iram mudar a cor da fonte.')"> <h8>Mais informações</h8> <br><br>
+            <h3>Clique para mudar a cor das letras</h3>
+            <input type="button" value="Branco" onclick="document.fgColor='white'"> <br><br>
+            <input type="button" value="Verde Claro" onclick="document.fgColor='lime'"><br><br>
+            <input type="button" value="Preto" onclick="document.fgColor='black'"><br><br>
+
+        </div>
+    </div>
+
+    <script src="functions.js"></script>
+</body>
+</html>
